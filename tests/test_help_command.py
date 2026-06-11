@@ -135,7 +135,7 @@ async def test_help_menu_generation(setup_user_and_session):
     assert isinstance(response, ToUser)
     assert not response.is_error
     # Category headers are localized; the default locale is English.
-    assert "Common Kommandos:" in response.text
+    assert "Common Commands:" in response.text
 
 
 @pytest.mark.asyncio

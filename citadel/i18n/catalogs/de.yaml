@@ -140,6 +140,7 @@ help:
   permission_denied: "Digger, du hast keine Rechte für {code}"
   not_implemented: "{code} - {short}\n(Noch nicht eingebaut)"
   category:
+    commands_suffix: "Kommandos:"
     common: "Standard"
     uncommon: "Fortgeschritten"
     unusual: "Selten"

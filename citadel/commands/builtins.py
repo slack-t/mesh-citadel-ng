@@ -528,7 +528,7 @@ class HelpCommand(BaseCommand):
 
         # Add category header and join lines
         category_name = context.t(f"help.category.{category.name.lower()}")
-        header = f"{category_name} Kommandos:"
+        header = f"{category_name} {context.t('help.category.commands_suffix')}"
         return header + "\n" + "  ".join(menu_lines)
 
     async def _show_command_help(self, context, command_code, user, room):
