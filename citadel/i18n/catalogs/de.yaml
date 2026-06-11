@@ -160,3 +160,11 @@ register:
   first_user_success: "{step}: Moin Sysop! Du bist der Boss und hast jetzt alle Rechte."
   success: "{step}: Boom! Registriert! Du darfst aber noch nicht viel machen, bis du gecheckt wurdest."
   invalid_step: "Kein Plan was Schritt {step} im Workflow {workflow} soll"
+
+create_room:
+  start: "Lass mal nen neuen Raum machen.\nGib mal den Raumnamen ein:"
+  name_ascii: "Raumnamen dürfen nur normale (ASCII) Zeichen haben, Digger."
+  name_too_short: "Raumname muss mindestens 3 Zeichen lang sein."
+  name_taken: "'{name}' gibt's schon. Denk dir was anderes aus."
+  created: "Raum '{name}' am Start!"
+  invalid_step: "Kein Plan was Schritt {step} im Workflow {workflow} soll"
