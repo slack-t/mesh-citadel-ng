@@ -3,6 +3,15 @@ room:
   enter_unread: "Willkommen im Raum '{room}'. In anderen Räumen gibt's noch was zu lesen."
   enter_no_unread: "Willkommen im Raum '{room}'. Nix mehr ungelesen, alles durch."
 
+bbs:
+  room_names:
+    lobby: "Lobby"
+    mail: "Mail"
+    aides: "Aides"
+    sysop: "Sysop"
+    system: "System"
+    twit: "Purgatory"
+
 messages:
   empty_room: "Gähn... absolut tote Hose (Keine Nachrichten)"
   no_new: "Nix Neues hier, Digger."

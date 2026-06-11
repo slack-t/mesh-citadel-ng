@@ -38,16 +38,18 @@ class Room:
     _room_order = []
 
     @classmethod
-    def get_system_room_names(cls, config):
+    def get_system_room_names(cls, config, locale: str = "de"):
         """Get system room names from config with fallback defaults."""
+        from citadel.i18n import t
+
         room_names = config.bbs.get('room_names', {})
         return {
-            SystemRoomIDs.LOBBY_ID: room_names.get('lobby', 'Lobby'),
-            SystemRoomIDs.MAIL_ID: room_names.get('mail', 'Mail'),
-            SystemRoomIDs.AIDES_ID: room_names.get('aides', 'Aides'),
-            SystemRoomIDs.SYSOP_ID: room_names.get('sysop', 'Sysop'),
-            SystemRoomIDs.SYSTEM_ID: room_names.get('system', 'System'),
-            SystemRoomIDs.TWIT_ID: room_names.get('twit', 'Purgatory'),
+            SystemRoomIDs.LOBBY_ID: room_names.get('lobby') or t("bbs.room_names.lobby", locale=locale),
+            SystemRoomIDs.MAIL_ID: room_names.get('mail') or t("bbs.room_names.mail", locale=locale),
+            SystemRoomIDs.AIDES_ID: room_names.get('aides') or t("bbs.room_names.aides", locale=locale),
+            SystemRoomIDs.SYSOP_ID: room_names.get('sysop') or t("bbs.room_names.sysop", locale=locale),
+            SystemRoomIDs.SYSTEM_ID: room_names.get('system') or t("bbs.room_names.system", locale=locale),
+            SystemRoomIDs.TWIT_ID: room_names.get('twit') or t("bbs.room_names.twit", locale=locale),
         }
 
     def __init__(self, db, config, identifier: int | str):
