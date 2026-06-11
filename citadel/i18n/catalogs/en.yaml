@@ -7,3 +7,8 @@ notify:
   pending_validations:
     one: "There is {count} pending validation."
     other: "There are {count} pending validations."
+
+errors:
+  session_invalid: "Session expired or broken."
+  type_mismatch: "Internal error: Transport sent {got}, but session wants {expected}."
+  bad_packet_format: "Internal error: Broken {type} format from transport."

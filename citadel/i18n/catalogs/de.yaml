@@ -7,3 +7,8 @@ notify:
   pending_validations:
     one: "{count} User wartet auf Freigabe."
     other: "{count} User warten auf Freigabe."
+
+errors:
+  session_invalid: "Session abgelaufen oder kaputt."
+  type_mismatch: "Interner Fehler: Transport schickt {got}, aber Session will {expected}."
+  bad_packet_format: "Interner Fehler: Kaputtes {type} Format vom Transport."
