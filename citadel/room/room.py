@@ -7,6 +7,7 @@ from dataclasses import dataclass
 import logging
 
 from citadel.auth.permissions import PermissionLevel
+from citadel.i18n import t
 
 log = logging.getLogger(__name__)
 
@@ -500,7 +501,11 @@ class Room:
 
         await cls.initialize_room_order(db, config)
         log.info(f"New room {name} created with ID {new_id} by {creator}")
-        await cls.system_log(db, config, f"New room {name} created by {creator}")
+        await cls.system_log(
+            db,
+            config,
+            t("system_log.room_created", name=name, creator=creator),
+        )
         return new_id
 
     async def delete_room(self, sys_user: str):
@@ -509,7 +514,11 @@ class Room:
             raise PermissionDeniedError(
                 f"Cannot delete system room '{self.name}' (ID: {self.room_id})")
 
-        await Room.system_log(self.db, self.config, f"Room '{self.name}' was deleted.")
+        await Room.system_log(
+            self.db,
+            self.config,
+            t("system_log.room_deleted", name=self.name),
+        )
 
         # Delete room and cascade
         await self.db.execute("DELETE FROM rooms WHERE id = ?", (self.room_id,))

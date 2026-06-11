@@ -6,6 +6,7 @@ import string
 
 from citadel.auth.passwords import generate_salt, hash_password
 from citadel.auth.permissions import PermissionLevel
+from citadel.i18n import t
 from citadel.room.room import Room
 from citadel.transport.packets import ToUser
 from citadel.user.user import User, UserStatus
@@ -311,8 +312,15 @@ class RegisterUserWorkflow(Workflow):
                 await context.session_mgr.mark_logged_in(context.session_id)
 
             context.session_mgr.clear_workflow(context.session_id)
-            await Room.system_log(db, context.config,
-                f"New user {data['display_name']} ({username}) registered")
+            await Room.system_log(
+                db,
+                context.config,
+                t(
+                    "system_log.user_registered",
+                    display_name=data["display_name"],
+                    username=username,
+                ),
+            )
             return ToUser(
                 session_id=context.session_id,
                 text=context.t("register.success", step=step_num)

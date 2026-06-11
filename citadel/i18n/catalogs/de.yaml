@@ -12,6 +12,13 @@ bbs:
     system: "System"
     twit: "Purgatory"
 
+system_log:
+  room_created: "Neuer Raum '{name}' von {creator} erstellt"
+  room_deleted: "Raum '{name}' wurde gelöscht"
+  user_validated: "User '{username}' von '{validator}' freigegeben"
+  user_rejected: "User '{username}' von '{validator}' abgelehnt"
+  user_registered: "Neuer User '{display_name}' ({username}) registriert"
+
 messages:
   empty_room: "Gähn... absolut tote Hose (Keine Nachrichten)"
   no_new: "Nix Neues hier, Digger."
