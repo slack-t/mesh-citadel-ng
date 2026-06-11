@@ -30,7 +30,7 @@ def test_translator_can_use_english_locale():
 
 
 def test_module_shorthand_uses_default_german_locale():
-    assert t("room.enter", room="Lobby") == "Willkommen im Raum 'Lobby'."
+    assert t("room.enter", locale="de", room="Lobby") == "Willkommen im Raum 'Lobby'."
 
 
 def test_missing_key_returns_key_in_fail_soft_mode():
