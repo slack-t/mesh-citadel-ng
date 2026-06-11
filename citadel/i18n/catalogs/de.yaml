@@ -207,3 +207,9 @@ edit_user:
     permission: "Rechte-Level"
     status: "Status"
     cancel: "Abbrechen"
+
+meshcore:
+  system_down: "System grad down, Digger. Versuch's später nochmal."
+  welcome_back: "Willkommen zurück, {username}! Wurdest automatisch eingeloggt."
+  auth_failed: "Auth-Fehler. Probier's nochmal, du packst das."
+  command_failed: "Kommando-Fehler. Irgendwas ist kaputt, probier's nochmal."

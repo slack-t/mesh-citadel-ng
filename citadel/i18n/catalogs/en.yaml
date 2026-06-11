@@ -207,3 +207,9 @@ edit_user:
     permission: "Permission level"
     status: "Status"
     cancel: "Cancel"
+
+meshcore:
+  system_down: "System is down right now. Try again later."
+  welcome_back: "Welcome back, {username}! You were logged in automatically."
+  auth_failed: "Authentication error. Try again."
+  command_failed: "Command error. Something is broken, try again."

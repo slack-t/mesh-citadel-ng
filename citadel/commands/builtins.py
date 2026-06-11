@@ -94,7 +94,7 @@ async def read_messages(context, msg_ids):
         log.debug(f"Adding message to read list: {msg['id']}")
         to_user_list.append(ToUser(
             session_id=context.session_id,
-            text="",  # Message content is in the message field
+            text=str(),  # Message content is in the message field
             message=message_response
         ))
 
@@ -499,9 +499,10 @@ class HelpCommand(BaseCommand):
                 continue
             menus.append(text)
 
+        menu_text = "\n\n".join(menus)
         return ToUser(
             session_id=context.session_id,
-            text="\n\n".join(menus)
+            text=menu_text
         )
 
     def _build_category_menu(self, context, all_commands, user, room, category):
