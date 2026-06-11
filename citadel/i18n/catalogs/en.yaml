@@ -128,3 +128,14 @@ help:
     unusual: "Unusual"
     aide: "Aide"
     sysop: "Sysop"
+
+login:
+  prompt_username: "1: {welcome}\n\nWho are you? (Username):"
+  register_workflow_missing: "Error: Registration workflow not found"
+  user_not_found: "User '{username}' not found. Try again or type 'new' to register.\nWho are you? (Username):"
+  prompt_password: "2: Password:"
+  too_many_attempts: "Too many failed attempts. Come back later."
+  wrong_password: "Nope, that was not it. Try again.\nWho are you? (Username):"
+  unread_mail: "\n* You have unread mail"
+  success: "3: Good to see you, {username}! You're in!\n{mail}"
+  invalid_step: "Invalid login step: {step}"
