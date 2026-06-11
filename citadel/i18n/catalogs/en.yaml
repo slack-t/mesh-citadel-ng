@@ -176,3 +176,16 @@ enter_message:
   aborted: "Message cancelled, nothing happened."
   sent: "Message {id} posted in {room}."
   invalid_step: "Invalid step {step}"
+
+validate_users:
+  start_prefix: "User validation\n\n"
+  quit: "Validation ended. Done for the day!"
+  invalid_command: "Huh? What? Use A/R/S/Q."
+  commands: "A=approve R=reject S=skip Q=quit"
+  all_done: "All users processed! High five!"
+  no_intro: "No info provided."
+  user_card: "User {index}/{total}\n{username} ({display_name})\nSubmitted: {submitted_at}\n\nInfo:\n{intro}\n\n{commands}"
+  approved_prefix: "'{username}' approved!\n\n"
+  approve_error: "Error approving '{username}': {error}"
+  rejected_prefix: "'{username}' rejected.\n\n"
+  reject_error: "Error rejecting '{username}': {error}"
