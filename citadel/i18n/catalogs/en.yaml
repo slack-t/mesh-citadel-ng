@@ -4,6 +4,7 @@ room:
   enter_no_unread: "Welcome to '{room}'. No rooms with unread messages."
 
 bbs:
+  welcome_default: "Welcome to {name}. Log in, or type 'new' to register."
   room_names:
     lobby: "Lobby"
     mail: "Mail"
