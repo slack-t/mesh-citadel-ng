@@ -10,7 +10,7 @@ log = logging.getLogger(__name__)
 class Translator:
     def __init__(
         self,
-        default_locale: str = "de",
+        default_locale: str = "en",
         available: tuple[str, ...] = ("en", "de"),
         strict: bool = False,
     ):

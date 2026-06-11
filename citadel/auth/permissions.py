@@ -99,7 +99,7 @@ def is_allowed(action: str, user, room=None) -> bool:
     return True
 
 
-def permission_denied(session_id, action: str, user, room=None, locale: str = "de"):
+def permission_denied(session_id, action: str, user, room=None, locale: str = "en"):
     requirement = ACTION_REQUIREMENTS.get(action)
     if requirement:
         do_action = requirement.description
