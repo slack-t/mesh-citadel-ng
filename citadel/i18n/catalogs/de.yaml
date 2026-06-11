@@ -168,3 +168,11 @@ create_room:
   name_taken: "'{name}' gibt's schon. Denk dir was anderes aus."
   created: "Raum '{name}' am Start!"
   invalid_step: "Kein Plan was Schritt {step} im Workflow {workflow} soll"
+
+enter_message:
+  prompt_recipient: "An wen geht die Nachricht? (Username):"
+  prompt_content: "Hau in die Tasten. Beende die Nachricht mit nem einzelnen '.' in ner neuen Zeile:"
+  recipient_not_found: "User nicht gefunden. Probier's nochmal."
+  aborted: "Nachricht abgebrochen, nix passiert."
+  sent: "Nachricht {id} in {room} rausgehauen."
+  invalid_step: "Ungültiger Schritt {step}"

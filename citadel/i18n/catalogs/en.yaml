@@ -168,3 +168,11 @@ create_room:
   name_taken: "'{name}' already exists. Think of something else."
   created: "Room '{name}' is ready!"
   invalid_step: "No idea what step {step} in workflow {workflow} is supposed to do"
+
+enter_message:
+  prompt_recipient: "Who is the message for? (Username):"
+  prompt_content: "Start typing. End the message with a single '.' on a new line:"
+  recipient_not_found: "User not found. Try again."
+  aborted: "Message cancelled, nothing happened."
+  sent: "Message {id} posted in {room}."
+  invalid_step: "Invalid step {step}"
