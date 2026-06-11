@@ -10,5 +10,11 @@ notify:
 
 errors:
   session_invalid: "Session abgelaufen oder kaputt."
+  not_logged_in: "Du musst dich einloggen, Digger."
   type_mismatch: "Interner Fehler: Transport schickt {got}, aber Session will {expected}."
   bad_packet_format: "Interner Fehler: Kaputtes {type} Format vom Transport."
+  unknown_workflow: "Kein Plan von diesem Workflow: {kind}"
+  workflow_active: "Kann keine Befehle ausführen, während du was anderes machst. Tippe 'cancel' zum Abbrechen."
+  invalid_request_type: "Falscher Request-Typ außerhalb vom Workflow."
+  permission_denied: "Du hast keine Rechte, um {action} in {location} zu machen."
+  context_label: "diesem Bereich"

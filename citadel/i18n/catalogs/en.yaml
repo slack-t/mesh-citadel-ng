@@ -10,5 +10,11 @@ notify:
 
 errors:
   session_invalid: "Session expired or broken."
+  not_logged_in: "You need to log in."
   type_mismatch: "Internal error: Transport sent {got}, but session wants {expected}."
   bad_packet_format: "Internal error: Broken {type} format from transport."
+  unknown_workflow: "Unknown workflow: {kind}"
+  workflow_active: "Cannot run commands while another action is active. Type 'cancel' to abort."
+  invalid_request_type: "Wrong request type outside workflow."
+  permission_denied: "You do not have permission to {action} in {location}."
+  context_label: "this context"
