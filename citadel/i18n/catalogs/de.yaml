@@ -3,6 +3,10 @@ room:
   enter_unread: "Willkommen im Raum '{room}'. In anderen Räumen gibt's noch was zu lesen."
   enter_no_unread: "Willkommen im Raum '{room}'. Nix mehr ungelesen, alles durch."
 
+messages:
+  empty_room: "Gähn... absolut tote Hose (Keine Nachrichten)"
+  no_new: "Nix Neues hier, Digger."
+
 notify:
   pending_validations:
     one: "{count} User wartet auf Freigabe."
@@ -18,3 +22,109 @@ errors:
   invalid_request_type: "Falscher Request-Typ außerhalb vom Workflow."
   permission_denied: "Du hast keine Rechte, um {action} in {location} zu machen."
   context_label: "diesem Bereich"
+  generic: "Fehler: {error}"
+
+cmd:
+  go_next_unread:
+    short: "Nächster Raum mit neuen Nachrichten"
+    help: "Gehe zum nächsten Raum mit ungelesenen Nachrichten. Überspringt Räume, die du schon kennst."
+  enter_message:
+    short: "Nachricht schreiben"
+    help: "Verfass eine neue Nachricht in diesem Raum."
+  reverse_read:
+    short: "Nachrichten rückwärts lesen"
+    help: "Lies Nachrichten von neu nach alt."
+  forward_read:
+    short: "Nachrichten vorwärts lesen"
+    help: "Lies Nachrichten von alt nach neu."
+  read_new:
+    short: "Neue Nachrichten lesen"
+    help: "Lies nur Nachrichten, die du noch nicht gesehen hast."
+  known_rooms:
+    short: "Bekannte Räume"
+    help: "Zeigt alle Räume, die du kennst."
+    no_rooms: "Sorry, für dich gibt's hier keine Räume."
+    list: "Hier sind unsere Räume:\n\n{rooms}"
+  ignore_room:
+    short: "Raum ignorieren"
+    help: "Ignoriere den aktuellen Raum oder hebe die Ignorierung auf."
+  quit:
+    short: "Abhauen (Quit)"
+    help: "Ausloggen und tschüss."
+    greeting: "Hau rein!\n\n"
+    goodbye: "Tschüssikowski! Komm wieder wenn du eingeloggt bist."
+  stop:
+    short: "Nachrichten stoppen"
+    help: "Hört auf, Nachrichten zu spammen."
+    cleared:
+      one: "Notbremse gezogen: {count} pending Nachricht"
+      other: "Notbremse gezogen: {count} pending Nachrichten"
+  cancel:
+    short: "Aktion abbrechen"
+    help: "Bricht den aktuellen Workflow ab und geht zurück in den Normalmodus."
+    nothing_to_cancel: "Gibt nix abzubrechen, chill."
+    aborted: "Eiskalt abgebrochen: {kind} workflow."
+    aborted_prefix: "Eiskalt abgebrochen: {kind} workflow.\n\n"
+  scan_messages:
+    short: "Nachrichten überfliegen"
+    help: "Zeigt eine Zusammenfassung der Nachrichten in diesem Raum."
+  change_room:
+    short: "Raum wechseln"
+    help: "Wechsle in einen anderen Raum. Gib den Namen oder die Nummer nach dem Kommando ein."
+    not_found: "Raum {name} nicht gefunden."
+  help:
+    short: "Hilfe"
+    help: "Zeigt das Hilfemenü mit allen Kommandos."
+  mail:
+    short: "Postamt"
+    help: "Geht direkt in den Mail-Raum für private Nachrichten."
+    not_found: "Raum {name} nicht gefunden."
+  who:
+    short: "Wer ist online?"
+    help: "Zeigt wer gerade alles rumhängt."
+    nobody: "Alleine hier. Keiner online."
+    list: "Diese Dudes sind online:\n{users}"
+  delete_message:
+    short: "Nachricht löschen"
+    help: "Löscht eine Nachricht mit bestimmter ID. Nur Aides und Sysops dürfen fremde Nachrichten löschen."
+    no_id: "Du musst schon ne Message-ID angeben. Nix passiert."
+    deleted: "Nachricht {id} in die Tonne gekloppt."
+    denied: "Finger weg! Du darfst Nachricht {id} nicht löschen."
+  block_user:
+    short: "User (ent)sperren"
+    help: "Sperrt (oder entsperrt) einen anderen User. Du siehst dann keine Nachrichten mehr von dem."
+  validate_users:
+    short: "User freigeben"
+    help: "Startet den Workflow um neue User zu validieren."
+    no_pending: "Niemand da, der auf Freigabe wartet."
+    workflow_unavailable: "Validierungs-Workflow nicht am Start."
+  create_room:
+    short: "Raum erstellen"
+    help: "Startet den Workflow für nen neuen Raum."
+    workflow_unavailable: "Raum-Erstellungs-Workflow nicht am Start."
+  edit_room:
+    short: "Raum bearbeiten"
+    help: "Ändert die Eigenschaften von diesem Raum."
+  edit_user:
+    short: "User bearbeiten"
+    help: "Ändert die Eigenschaften von nem User."
+  fast_forward:
+    short: "Vorspulen"
+    help: "Spult direkt zur neuesten Nachricht in diesem Raum vor und überspringt den ganzen Rest."
+  kill_room:
+    short: "Raum löschen"
+    help: "Löscht den aktuellen Raum samt allen Nachrichten endgültig. (Nur für Sysops, Systemräume können nicht gelöscht werden)."
+    no_room: "Du bist in gar keinem Raum, Digger."
+    deleted: "BÄM! Raum '{name}' wurde komplett vaporisiert und du wurdest in die Lobby teleportiert."
+    delete_error: "Fehler beim Löschen: {error}"
+
+help:
+  unknown_command: "Hä? Was soll das sein: {code}"
+  permission_denied: "Digger, du hast keine Rechte für {code}"
+  not_implemented: "{code} - {short}\n(Noch nicht eingebaut)"
+  category:
+    common: "Standard"
+    uncommon: "Fortgeschritten"
+    unusual: "Selten"
+    aide: "Aide"
+    sysop: "Sysop"

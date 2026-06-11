@@ -3,6 +3,10 @@ room:
   enter_unread: "Welcome to '{room}'. There are unread messages elsewhere."
   enter_no_unread: "Welcome to '{room}'. No rooms with unread messages."
 
+messages:
+  empty_room: "Yawn... absolutely dead in here. (No messages)"
+  no_new: "Nothing new here."
+
 notify:
   pending_validations:
     one: "There is {count} pending validation."
@@ -18,3 +22,109 @@ errors:
   invalid_request_type: "Wrong request type outside workflow."
   permission_denied: "You do not have permission to {action} in {location}."
   context_label: "this context"
+  generic: "Error: {error}"
+
+cmd:
+  go_next_unread:
+    short: "Next room with unread"
+    help: "Go to the next room with unread messages. Skips rooms you're already caught up with."
+  enter_message:
+    short: "Write a message"
+    help: "Write a new message in this room."
+  reverse_read:
+    short: "Read backwards"
+    help: "Read messages from newest to oldest."
+  forward_read:
+    short: "Read forwards"
+    help: "Read messages from oldest to newest."
+  read_new:
+    short: "Read new messages"
+    help: "Read only messages you haven't seen yet."
+  known_rooms:
+    short: "Known rooms"
+    help: "Lists all rooms you have access to."
+    no_rooms: "Sorry, no rooms available for you."
+    list: "Here are our rooms:\n\n{rooms}"
+  ignore_room:
+    short: "Ignore room"
+    help: "Ignore the current room or unignore it."
+  quit:
+    short: "Quit (log out)"
+    help: "Log out and bye."
+    greeting: "Come on in!\n\n"
+    goodbye: "See ya! Come back when you're logged in."
+  stop:
+    short: "Stop messages"
+    help: "Stop the message queue from spamming you."
+    cleared:
+      one: "Emergency brake pulled: {count} pending message"
+      other: "Emergency brake pulled: {count} pending messages"
+  cancel:
+    short: "Cancel action"
+    help: "Abort the current workflow and return to normal mode."
+    nothing_to_cancel: "Nothing to cancel, chill."
+    aborted: "Ice cold cancel: {kind} workflow."
+    aborted_prefix: "Ice cold cancel: {kind} workflow.\n\n"
+  scan_messages:
+    short: "Scan messages"
+    help: "Shows a summary of messages in this room."
+  change_room:
+    short: "Change room"
+    help: "Switch to another room. Enter the name or number."
+    not_found: "Room '{name}' not found."
+  help:
+    short: "Help"
+    help: "Shows the help menu with all commands."
+  mail:
+    short: "Post office"
+    help: "Goes directly to the Mail room for private messages."
+    not_found: "Room '{name}' not found."
+  who:
+    short: "Who's online?"
+    help: "Shows who's hanging around right now."
+    nobody: "All alone here. Nobody online."
+    list: "These dudes are online:\n{users}"
+  delete_message:
+    short: "Delete message"
+    help: "Delete a message by ID. Aides/Sysops can delete any message."
+    no_id: "You need to provide a message ID. Nothing happened."
+    deleted: "Message {id} binned."
+    denied: "Hands off! You can't delete message {id}."
+  block_user:
+    short: "Block/unblock user"
+    help: "Block (or unblock) another user. You won't see their messages."
+  validate_users:
+    short: "Validate users"
+    help: "Starts the workflow to validate new users."
+    no_pending: "Nobody waiting for validation."
+    workflow_unavailable: "Validation workflow not available."
+  create_room:
+    short: "Create room"
+    help: "Starts the workflow for creating a new room."
+    workflow_unavailable: "Room creation workflow not available."
+  edit_room:
+    short: "Edit room"
+    help: "Change the properties of this room."
+  edit_user:
+    short: "Edit user"
+    help: "Change the properties of a user."
+  fast_forward:
+    short: "Fast forward"
+    help: "Jump to the latest message, skipping everything else."
+  kill_room:
+    short: "Delete room"
+    help: "Permanently deletes the current room and all its messages."
+    no_room: "You're not in any room."
+    deleted: "BOOM! Room '{name}' has been completely vaporized and you've been teleported to the Lobby."
+    delete_error: "Error deleting room: {error}"
+
+help:
+  unknown_command: "Huh? What's that: {code}"
+  permission_denied: "You don't have access to {code}."
+  not_implemented: "{code} - {short}\n(Not yet implemented)"
+  category:
+    common: "Common"
+    uncommon: "Advanced"
+    unusual: "Unusual"
+    aide: "Aide"
+    sysop: "Sysop"
