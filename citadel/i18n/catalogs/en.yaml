@@ -189,3 +189,21 @@ validate_users:
   approve_error: "Error approving '{username}': {error}"
   rejected_prefix: "'{username}' rejected.\n\n"
   reject_error: "Error rejecting '{username}': {error}"
+
+edit_user:
+  prompt_target: "Which user do you want to edit?\nType 'cancel' to abort"
+  user_not_found: "User not found. Enter a real name or type 'cancel'."
+  cancelled: "Edit cancelled. Bye!"
+  reset_password_prompt: "Reset password\nEnter old password:"
+  current_display_name: "Current display name: {display_name}\nNew display name:"
+  choose_permission: "Choose the new permission level:\n{levels}"
+  choose_status: "Choose the new status:\n{statuses}"
+  invalid_permission: "Wrong choice. Pick a valid one."
+  invalid_status: "Wrong choice. Pick a valid status."
+  menu: "Username: {username}\n{options}"
+  option:
+    display_name: "Display name"
+    reset_password: "Reset password"
+    permission: "Permission level"
+    status: "Status"
+    cancel: "Cancel"

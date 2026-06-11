@@ -189,3 +189,21 @@ validate_users:
   approve_error: "Fehler beim Freigeben von '{username}': {error}"
   rejected_prefix: "'{username}' abgelehnt.\n\n"
   reject_error: "Fehler beim Ablehnen von '{username}': {error}"
+
+edit_user:
+  prompt_target: "Welchen User willst du bearbeiten?\nTippe 'cancel' zum Abbrechen"
+  user_not_found: "User nicht gefunden. Gib nen echten Namen ein oder tippe 'cancel'."
+  cancelled: "Bearbeiten abgebrochen. Ciao!"
+  reset_password_prompt: "Passwort zurücksetzen\nAltes Passwort eingeben:"
+  current_display_name: "Aktueller Anzeigename: {display_name}\nNeuer Anzeigename her:"
+  choose_permission: "Wähle das neue Rechte-Level:\n{levels}"
+  choose_status: "Wähle den neuen Status:\n{statuses}"
+  invalid_permission: "Falsche Wahl, Digger. Wähl was Gültiges aus."
+  invalid_status: "Falsche Wahl, Digger. Wähl nen gültigen Status."
+  menu: "Benutzername: {username}\n{options}"
+  option:
+    display_name: "Anzeigename"
+    reset_password: "Passwort zurücksetzen"
+    permission: "Rechte-Level"
+    status: "Status"
+    cancel: "Abbrechen"
