@@ -39,10 +39,8 @@ class Room:
     _room_order = []
 
     @classmethod
-    def get_system_room_names(cls, config, locale: str = "de"):
+    def get_system_room_names(cls, config, locale: str = "en"):
         """Get system room names from config with fallback defaults."""
-        from citadel.i18n import t
-
         room_names = config.bbs.get('room_names', {})
         return {
             SystemRoomIDs.LOBBY_ID: room_names.get('lobby') or t("bbs.room_names.lobby", locale=locale),

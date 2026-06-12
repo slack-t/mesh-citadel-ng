@@ -134,8 +134,8 @@ async def test_help_menu_generation(setup_user_and_session):
 
     assert isinstance(response, ToUser)
     assert not response.is_error
-    # Category headers are localized; "Common" is now "Standard".
-    assert "Standard Kommandos:" in response.text
+    # Category headers are localized; the default locale is English.
+    assert "Common Commands:" in response.text
 
 
 @pytest.mark.asyncio
@@ -158,10 +158,10 @@ async def test_specific_command_help(setup_user_and_session):
 
     assert isinstance(response, ToUser)
     assert not response.is_error
-    # "G" is now ChangeRoomCommand ("Raum wechseln"). Detailed help renders
+    # "G" is now ChangeRoomCommand ("Change room"). Detailed help renders
     # as "<code> - <short_text>\n<help_text>".
     assert "G - " in response.text
-    assert "Raum wechseln" in response.text
+    assert "Change room" in response.text
 
 
 @pytest.mark.asyncio
@@ -185,7 +185,7 @@ async def test_unimplemented_command_help(setup_user_and_session):
     assert isinstance(response, ToUser)
     assert not response.is_error
     assert "I - " in response.text
-    assert "(Noch nicht eingebaut)" in response.text
+    assert "(Not yet implemented)" in response.text
 
 
 @pytest.mark.asyncio

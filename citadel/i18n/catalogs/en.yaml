@@ -140,6 +140,7 @@ help:
   permission_denied: "You don't have access to {code}."
   not_implemented: "{code} - {short}\n(Not yet implemented)"
   category:
+    commands_suffix: "Commands:"
     common: "Common"
     uncommon: "Advanced"
     unusual: "Unusual"

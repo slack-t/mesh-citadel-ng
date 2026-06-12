@@ -18,7 +18,7 @@ class WorkflowContext:
     config: "ConfigManager"
     session_mgr: "SessionManager"
     wf_state: "WorkflowState"
-    locale: str = "de"
+    locale: str = "en"
 
     def t(self, key: str, **kwargs) -> str:
         return _i18n.t(key, locale=self.locale, **kwargs)

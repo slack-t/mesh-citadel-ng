@@ -25,7 +25,7 @@ class CommandContext:
     session_mgr: "SessionManager"
     msg_mgr: "MessageManager"
     session_id: str
-    locale: str = "de"
+    locale: str = "en"
 
     def t(self, key: str, **kwargs) -> str:
         return _i18n.t(key, locale=self.locale, **kwargs)

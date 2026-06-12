@@ -1,6 +1,6 @@
 from citadel.i18n.translator import Translator
 
-_translator = Translator(default_locale="de")
+_translator = Translator(default_locale="en")
 t = _translator.t
 tn = _translator.tn
 
@@ -8,13 +8,13 @@ tn = _translator.tn
 def resolve_locale(state, config) -> str:
     """Return the effective locale for a session.
 
-    Priority: session override -> config system.locale -> hardcoded fallback "de".
+    Priority: session override -> config system.locale -> hardcoded fallback "en".
     """
     if state and getattr(state, "locale", None):
         return state.locale
     if config and isinstance(getattr(config, "system", None), dict):
-        return config.system.get("locale", "de")
-    return "de"
+        return config.system.get("locale", "en")
+    return "en"
 
 
 def get_localized_config(value, locale: str, fallback: str = "") -> str:

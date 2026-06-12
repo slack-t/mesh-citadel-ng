@@ -1,5 +1,6 @@
 system: &system
   name: "Tae's alpha BBS"
+  locale: en
 
 bbs:
   <<: *system

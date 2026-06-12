@@ -43,8 +43,8 @@ def test_resolve_locale_precedence():
 
     assert resolve_locale(state, config) == "en"
     assert resolve_locale(SessionState(), config) == "de"
-    assert resolve_locale(SessionState(), None) == "de"
-    assert resolve_locale(None, None) == "de"
+    assert resolve_locale(SessionState(), None) == "en"
+    assert resolve_locale(None, None) == "en"
 
 
 def test_command_context_t_uses_english_locale():
